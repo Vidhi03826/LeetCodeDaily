@@ -2,12 +2,12 @@
 
 <ul>
 	<li>Alice starts by removing <strong>exactly</strong> 10 stones on her first turn.</li>
-	<li>For each subsequent turn, each player removes <strong>exactly</strong> 1 fewer<strong> </strong>stone<strong> </strong>than the previous opponent.</li>
+	<li>For each subsequent turn, each player removes <strong>exactly 1 fewer</strong> stone than the previous opponent.</li>
 </ul>
 
 <p>The player who cannot make a move loses the game.</p>
 
-<p>Given a positive integer <code>n</code>, return <code>true</code> if Alice wins the game and <code>false</code> otherwise.</p>
+<p>Given a positive integer <code>n</code>, representing the initial total number of stones in the pile, return <code>true</code> if Alice wins the game and <code>false</code> otherwise.</p>
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
